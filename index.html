@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Play with Time!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="nav-container">
+    <button class="nav-btn" onclick="location.href='./goback.html'">
+Go Back
+</button>
+
+<button class="nav-btn" onclick="location.href='./goforward.html'">
+Go Forward
+</button>
+</div>
+
+<div class="container">
+    <button id="theme-toggle" class="theme-btn">
+        <span id="btn-emoji">🌕</span>
+    </button>
+    
+    <h1><span id="main-emoji">🌍</span>World Clock</h1>
+
+    <div class="clock-row">
+        <select id="locationSelect"></select>
+        </div>
+</div>
+        <div class="clock">
+            <div class="flip" id="hour1">0</div>
+            <div class="flip" id="hour2">0</div>
+            <span class="colon">:</span>
+            <div class="flip" id="min1">0</div>
+            <div class="flip" id="min2">0</div>
+            <span class="colon">:</span>
+            <div class="flip" id="sec1">0</div>
+            <div class="flip" id="sec2">0</div>
+
+            <span class="adwik">-</span>
+
+            <div class="flip" id="mon1">-</div>
+            <div class="flip" id="mon2">-</div>
+            <div class="flip" id="mon3">-</div>
+            <span class="hyphen">-</span>
+            <div class="flip" id="day1">0</div>
+            <div class="flip" id="day2">0</div>
+
+            <span class="hyphen">-</span>
+        
+
+            <div class="nope" id="y1">0</div>
+            <div class="nope" id="y2">0</div>
+            <div class="flip" id="y3">0</div>
+            <div class="flip" id="y4">0</div>
+        </div>
+<script src="script.js" defer></script>
+</body>
+</html>

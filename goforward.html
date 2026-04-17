@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Time Traveler - Go Forward</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="center-page">    <!-- Theme Toggle Button -->
+<button id="theme-toggle" class="theme-btn">
+    🌙
+</button>
+    <div class="nav-container">
+        <button class="nav-btn home-btn" onclick="window.location.href='index.html'">Home</button>
+    </div>
+
+    <div class="container" style="margin-top: 80px;">
+        <h1>🚀 How far into the future?</h1>
+        
+        <div class="date-input-container">
+            <div>
+                <div class="label">Day</div>
+                <input type="text" id="day" class="flip-input" placeholder="DD" min="1" max="31" maxlength="2">
+            </div>
+            <div>
+                <div class="label">Month</div>
+                <input type="text" id="month" class="flip-input" placeholder="MM" min="1" max="12" maxlength="2">
+            </div>
+            <div>
+                <div class="label">Year</div>
+                <input type="text" id="year" class="flip-input year-input" placeholder="YYYY" min="2026" max="2052" maxlength="4">
+            </div>
+        </div>
+
+        <button class="nav-btn calc-btn" onclick="calculateFuture()">Calculate Future</button>
+        <div id="result" class="result-clock">
+            <div class="flip" id="years">0</div>
+            <div class="flip" id="months">0</div>
+            <div class="flip" id="weeks">0</div>
+            <div class="flip" id="days">0</div>
+        </div>
+    </div>
+
+    <!-- Link to your external JS file here -->
+    <script src="goforward.js"></script>
+</body>
+</html>
